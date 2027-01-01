@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">PhotoMagic</string>
+    <string name="tagline">Pro Photo Studio</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_ai">AI Magic</string>
+    <string name="nav_collage">Collage</string>
+    <string name="action_edit_photo">Edit Photo</string>
+    <string name="action_collage_maker">Collage Maker</string>
+    <string name="action_ai_tools">AI Tools</string>
+    <string name="action_export">Export</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_compare">Compare</string>
+    <string name="action_import_photo">Import Photo</string>
+    <string name="search_projects_hint">Search projects, filters, or tools…</string>
+    <string name="section_recent_projects">Recent Projects</string>
+    <string name="section_saved_photos">Saved Photos</string>
+    <string name="section_quick_samples">Try with Studio Samples</string>
+    <string name="empty_projects_title">Your studio awaits</string>
+    <string name="empty_projects_subtitle">Import a photo from your device or tap a sample to start editing.</string>
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_subtitle">Tap the heart icon on any saved project to keep it here.</string>
+    <string name="ai_processing_label">Gemini AI is crafting your edit…</string>
+    <string name="ai_processing_hint">This typically takes 15–45 seconds for high-res imaging.</string>
+    <string name="share_chooser_title">Share with PhotoMagic</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_theme_toggle">Toggle light and dark theme</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_more_options">Project options</string>
+    <string name="cd_app_logo">PhotoMagic logo</string>
+    <string name="cd_edited_preview">Edited photo preview</string>
+</resources>

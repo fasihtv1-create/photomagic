@@ -1,0 +1,6 @@
+{
+  "name": "PhotoMagic",
+  "description": "Professional Android photo editor with 30+ filters, collage maker, stickers, custom text, and Gemini-powered AI photo tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
